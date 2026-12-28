@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 19:54:21 UTC",
+  "updated_at": "2026-12-28 11:59:12 UTC",
   "ranking_metric": "stars",
   "topics": [
     "artificial-intelligence",
@@ -13,18 +13,18 @@
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "stars": 330322,
-      "forks": 48116,
-      "size_kb": 69248,
+      "stars": 330711,
+      "forks": 48159,
+      "size_kb": 68554,
       "language": "JavaScript",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "pushed_at": "2026-12-23T12:51:01Z"
+      "pushed_at": "2026-12-28T11:51:10Z"
     },
     {
       "name": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "stars": 301124,
-      "forks": 37959,
+      "stars": 301517,
+      "forks": 37998,
       "size_kb": 533789,
       "language": "TypeScript",
       "description": "DeepSeek Harness: Everything is a Plugin.",
@@ -33,28 +33,28 @@
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "stars": 276655,
-      "forks": 63571,
-      "size_kb": 1896684,
+      "stars": 276813,
+      "forks": 63636,
+      "size_kb": 1906092,
       "language": "Python",
       "description": "The agent that grows with you",
-      "pushed_at": "2026-12-27T19:54:03Z"
+      "pushed_at": "2026-12-28T11:58:45Z"
     },
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "stars": 224567,
-      "forks": 11721,
-      "size_kb": 199559,
+      "stars": 224781,
+      "forks": 11732,
+      "size_kb": 199877,
       "language": "TypeScript",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "pushed_at": "2026-12-27T10:57:52Z"
+      "pushed_at": "2026-12-28T07:02:16Z"
     },
     {
       "name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "stars": 220501,
-      "forks": 13109,
+      "stars": 220835,
+      "forks": 13139,
       "size_kb": 14333,
       "language": "JavaScript",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
@@ -63,77 +63,77 @@
     {
       "name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "stars": 216847,
-      "forks": 14161,
-      "size_kb": 6639835,
+      "stars": 218902,
+      "forks": 14281,
+      "size_kb": 6749646,
       "language": "TypeScript",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "pushed_at": "2026-12-27T19:52:45Z"
+      "pushed_at": "2026-12-28T11:59:10Z"
     },
     {
       "name": "tensorflow/tensorflow",
       "url": "https://github.com/tensorflow/tensorflow",
-      "stars": 200376,
-      "forks": 76814,
-      "size_kb": 1482694,
+      "stars": 200402,
+      "forks": 76816,
+      "size_kb": 1482914,
       "language": "C++",
       "description": "An Open Source Machine Learning Framework for Everyone",
-      "pushed_at": "2026-12-27T14:46:28Z"
+      "pushed_at": "2026-12-28T11:39:20Z"
     },
     {
       "name": "ollama/ollama",
       "url": "https://github.com/ollama/ollama",
-      "stars": 191610,
-      "forks": 19938,
-      "size_kb": 106816,
+      "stars": 191686,
+      "forks": 19952,
+      "size_kb": 107219,
       "language": "Go",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "pushed_at": "2026-12-27T18:39:36Z"
+      "pushed_at": "2026-12-28T08:47:12Z"
     },
     {
       "name": "Significant-Gravitas/AutoGPT",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 188769,
-      "forks": 45753,
-      "size_kb": 771655,
+      "stars": 188795,
+      "forks": 45750,
+      "size_kb": 770498,
       "language": "Python",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "pushed_at": "2026-12-27T19:31:45Z"
+      "pushed_at": "2026-12-28T11:56:01Z"
     },
     {
       "name": "f/prompts.chat",
       "url": "https://github.com/f/prompts.chat",
-      "stars": 181664,
-      "forks": 22965,
-      "size_kb": 1025867,
+      "stars": 181706,
+      "forks": 22969,
+      "size_kb": 1025868,
       "language": "MDX",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "pushed_at": "2026-12-24T07:09:33Z"
+      "pushed_at": "2026-12-28T09:56:51Z"
     },
     {
       "name": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
-      "stars": 170416,
-      "forks": 35628,
-      "size_kb": 601715,
+      "stars": 170446,
+      "forks": 35645,
+      "size_kb": 601536,
       "language": "Python",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "pushed_at": "2026-12-26T22:49:47Z"
+      "pushed_at": "2026-12-28T11:54:28Z"
     },
     {
       "name": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "stars": 165539,
-      "forks": 16022,
-      "size_kb": 41154,
+      "stars": 165762,
+      "forks": 16048,
+      "size_kb": 41321,
       "language": "Python",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "pushed_at": "2026-12-27T17:34:42Z"
+      "pushed_at": "2026-12-28T05:18:35Z"
     },
     {
       "name": "AUTOMATIC1111/stable-diffusion-webui",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "stars": 165534,
+      "stars": 165538,
       "forks": 30344,
       "size_kb": 36552,
       "language": "Python",
@@ -143,88 +143,88 @@
     {
       "name": "langgenius/dify",
       "url": "https://github.com/langgenius/dify",
-      "stars": 163823,
-      "forks": 26011,
-      "size_kb": 863921,
+      "stars": 163864,
+      "forks": 26025,
+      "size_kb": 870926,
       "language": "Python",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "pushed_at": "2026-12-27T19:42:47Z"
+      "pushed_at": "2026-12-28T11:35:46Z"
     },
     {
       "name": "open-webui/open-webui",
       "url": "https://github.com/open-webui/open-webui",
-      "stars": 162244,
-      "forks": 23502,
-      "size_kb": 1097050,
+      "stars": 162315,
+      "forks": 23509,
+      "size_kb": 1097211,
       "language": "Svelte",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "pushed_at": "2026-12-25T03:42:03Z"
+      "pushed_at": "2026-12-28T05:40:37Z"
     },
     {
       "name": "langflow-ai/langflow",
       "url": "https://github.com/langflow-ai/langflow",
-      "stars": 157552,
-      "forks": 10556,
-      "size_kb": 1859735,
+      "stars": 157564,
+      "forks": 10560,
+      "size_kb": 1859830,
       "language": "Python",
       "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-      "pushed_at": "2026-12-27T00:23:53Z"
+      "pushed_at": "2026-12-28T10:37:30Z"
     },
     {
       "name": "langchain-ai/langchain",
       "url": "https://github.com/langchain-ai/langchain",
-      "stars": 151254,
-      "forks": 25401,
-      "size_kb": 652709,
+      "stars": 151286,
+      "forks": 25407,
+      "size_kb": 652730,
       "language": "Python",
       "description": "The agent engineering platform.",
-      "pushed_at": "2026-12-27T09:36:12Z"
+      "pushed_at": "2026-12-28T08:11:20Z"
     },
     {
       "name": "harry0703/MoneyPrinterTurbo",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-      "stars": 151050,
-      "forks": 24430,
-      "size_kb": 546152,
+      "stars": 151128,
+      "forks": 24445,
+      "size_kb": 546752,
       "language": "Python",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "pushed_at": "2026-12-27T10:35:13Z"
+      "pushed_at": "2026-12-28T02:27:05Z"
     },
     {
       "name": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
-      "stars": 146052,
-      "forks": 21557,
-      "size_kb": 358221,
+      "stars": 146141,
+      "forks": 21561,
+      "size_kb": 358753,
       "language": "TypeScript",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "pushed_at": "2026-12-27T18:40:37Z"
+      "pushed_at": "2026-12-28T11:35:07Z"
     },
     {
       "name": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
-      "stars": 134180,
-      "forks": 9128,
-      "size_kb": 198597,
+      "stars": 134422,
+      "forks": 9143,
+      "size_kb": 240745,
       "language": "JavaScript",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "pushed_at": "2026-12-27T19:53:37Z"
+      "pushed_at": "2026-12-28T11:45:07Z"
     },
     {
       "name": "shadcn-ui/ui",
       "url": "https://github.com/shadcn-ui/ui",
-      "stars": 131766,
-      "forks": 11193,
+      "stars": 131833,
+      "forks": 11210,
       "size_kb": 78139,
       "language": "TypeScript",
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-      "pushed_at": "2026-12-27T09:43:57Z"
+      "pushed_at": "2026-12-28T07:10:54Z"
     },
     {
       "name": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
-      "stars": 129036,
-      "forks": 7552,
+      "stars": 129135,
+      "forks": 7556,
       "size_kb": 25055,
       "language": "Go",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
@@ -233,8 +233,8 @@
     {
       "name": "TauricResearch/TradingAgents",
       "url": "https://github.com/TauricResearch/TradingAgents",
-      "stars": 127568,
-      "forks": 24289,
+      "stars": 127636,
+      "forks": 24297,
       "size_kb": 11790,
       "language": "TypeScript",
       "description": "TradingAgents: Towards Agentic Finance Research",
@@ -243,8 +243,8 @@
     {
       "name": "microsoft/generative-ai-for-beginners",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "stars": 126099,
-      "forks": 68176,
+      "stars": 126131,
+      "forks": 68201,
       "size_kb": 7177161,
       "language": "Jupyter Notebook",
       "description": "21 Lessons, Get Started Building with Generative AI ",
@@ -253,88 +253,88 @@
     {
       "name": "paperclipai/paperclip",
       "url": "https://github.com/paperclipai/paperclip",
-      "stars": 124761,
-      "forks": 20822,
-      "size_kb": 693750,
+      "stars": 124915,
+      "forks": 20839,
+      "size_kb": 694047,
       "language": "TypeScript",
       "description": "The open-source app everyone uses to manage agents at work",
-      "pushed_at": "2026-12-27T19:16:14Z"
+      "pushed_at": "2026-12-28T11:56:19Z"
     },
     {
       "name": "browser-use/browser-use",
       "url": "https://github.com/browser-use/browser-use",
-      "stars": 124501,
-      "forks": 14002,
+      "stars": 124548,
+      "forks": 14010,
       "size_kb": 44616,
       "language": "Python",
       "description": "Stealth browser infrastructure for AI agents.",
-      "pushed_at": "2026-12-26T16:58:17Z"
+      "pushed_at": "2026-12-28T11:26:04Z"
     },
     {
       "name": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "stars": 124320,
-      "forks": 11008,
-      "size_kb": 1283467,
+      "stars": 124387,
+      "forks": 11018,
+      "size_kb": 1311794,
       "language": "TypeScript",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "pushed_at": "2026-12-27T19:34:16Z"
+      "pushed_at": "2026-12-28T11:31:05Z"
     },
     {
       "name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "stars": 114946,
-      "forks": 11015,
-      "size_kb": 606828,
+      "stars": 115320,
+      "forks": 11072,
+      "size_kb": 607399,
       "language": "TypeScript",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "pushed_at": "2026-12-27T17:30:49Z"
+      "pushed_at": "2026-12-28T11:59:08Z"
     },
     {
       "name": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
-      "stars": 114624,
-      "forks": 7891,
-      "size_kb": 1725757,
+      "stars": 114851,
+      "forks": 7908,
+      "size_kb": 1723224,
       "language": "JavaScript",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "pushed_at": "2026-12-27T16:48:14Z"
+      "pushed_at": "2026-12-28T05:21:03Z"
     },
     {
       "name": "rasbt/LLMs-from-scratch",
       "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "stars": 110592,
-      "forks": 17111,
-      "size_kb": 17716,
+      "stars": 110639,
+      "forks": 17119,
+      "size_kb": 17772,
       "language": "Jupyter Notebook",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "pushed_at": "2026-12-27T19:43:14Z"
+      "pushed_at": "2026-12-27T21:32:41Z"
     },
     {
       "name": "google-gemini/gemini-cli",
       "url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 110310,
-      "forks": 15239,
-      "size_kb": 106677,
+      "stars": 110340,
+      "forks": 15246,
+      "size_kb": 106854,
       "language": "TypeScript",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-      "pushed_at": "2026-12-24T01:27:37Z"
+      "pushed_at": "2026-12-28T00:42:32Z"
     },
     {
       "name": "pytorch/pytorch",
       "url": "https://github.com/pytorch/pytorch",
-      "stars": 106467,
-      "forks": 30392,
-      "size_kb": 1805042,
+      "stars": 106510,
+      "forks": 30393,
+      "size_kb": 1806164,
       "language": "Python",
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-      "pushed_at": "2026-12-27T19:51:10Z"
+      "pushed_at": "2026-12-28T11:33:32Z"
     },
     {
       "name": "hacksider/Deep-Live-Cam",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "stars": 102632,
-      "forks": 14904,
+      "stars": 102812,
+      "forks": 14928,
       "size_kb": 156397,
       "language": "Python",
       "description": "real time face swap and one-click video deepfake with only a single image",
@@ -343,58 +343,58 @@
     {
       "name": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "stars": 102413,
-      "forks": 3010,
-      "size_kb": 405899,
+      "stars": 102577,
+      "forks": 3017,
+      "size_kb": 408119,
       "language": "JavaScript",
       "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-      "pushed_at": "2026-12-27T08:31:15Z"
+      "pushed_at": "2026-12-28T11:05:52Z"
     },
     {
       "name": "vllm-project/vllm",
       "url": "https://github.com/vllm-project/vllm",
-      "stars": 99705,
-      "forks": 26902,
-      "size_kb": 458617,
+      "stars": 99756,
+      "forks": 26938,
+      "size_kb": 459599,
       "language": "Python",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "pushed_at": "2026-12-27T15:38:07Z"
+      "pushed_at": "2026-12-28T11:59:18Z"
     },
     {
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": 96986,
-      "forks": 15552,
-      "size_kb": 4675199,
+      "stars": 97164,
+      "forks": 15587,
+      "size_kb": 4645982,
       "language": "TypeScript",
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-      "pushed_at": "2026-12-27T19:48:17Z"
+      "pushed_at": "2026-12-28T11:53:41Z"
     },
     {
       "name": "OpenHands/OpenHands",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 96501,
-      "forks": 13003,
-      "size_kb": 777583,
+      "stars": 96568,
+      "forks": 13012,
+      "size_kb": 778042,
       "language": "TypeScript",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "pushed_at": "2026-12-27T12:03:41Z"
+      "pushed_at": "2026-12-28T09:19:50Z"
     },
     {
       "name": "infiniflow/ragflow",
       "url": "https://github.com/infiniflow/ragflow",
-      "stars": 95962,
-      "forks": 11755,
-      "size_kb": 217801,
+      "stars": 96120,
+      "forks": 11787,
+      "size_kb": 219190,
       "language": "Go",
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "pushed_at": "2026-12-27T13:06:50Z"
+      "pushed_at": "2026-12-28T11:59:20Z"
     },
     {
       "name": "microsoft/ML-For-Beginners",
       "url": "https://github.com/microsoft/ML-For-Beginners",
-      "stars": 93061,
-      "forks": 23148,
+      "stars": 93083,
+      "forks": 23152,
       "size_kb": 2859979,
       "language": "Jupyter Notebook",
       "description": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
@@ -403,8 +403,8 @@
     {
       "name": "opencv/opencv",
       "url": "https://github.com/opencv/opencv",
-      "stars": 92208,
-      "forks": 57209,
+      "stars": 92224,
+      "forks": 57210,
       "size_kb": 579823,
       "language": "C++",
       "description": "Open Source Computer Vision Library",
@@ -413,18 +413,18 @@
     {
       "name": "rtk-ai/rtk",
       "url": "https://github.com/rtk-ai/rtk",
-      "stars": 91363,
-      "forks": 5944,
-      "size_kb": 22116,
+      "stars": 91456,
+      "forks": 5949,
+      "size_kb": 22123,
       "language": "Rust",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "pushed_at": "2026-12-26T12:18:29Z"
+      "pushed_at": "2026-12-28T09:00:13Z"
     },
     {
       "name": "datawhalechina/hello-agents",
       "url": "https://github.com/datawhalechina/hello-agents",
-      "stars": 91147,
-      "forks": 11362,
+      "stars": 91229,
+      "forks": 11366,
       "size_kb": 315500,
       "language": "Python",
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
@@ -433,8 +433,8 @@
     {
       "name": "unclecode/crawl4ai",
       "url": "https://github.com/unclecode/crawl4ai",
-      "stars": 89491,
-      "forks": 9413,
+      "stars": 89522,
+      "forks": 9423,
       "size_kb": 152704,
       "language": "Python",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
@@ -443,28 +443,28 @@
     {
       "name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 88091,
-      "forks": 7826,
-      "size_kb": 63258,
+      "stars": 88286,
+      "forks": 7850,
+      "size_kb": 63260,
       "language": "Python",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "pushed_at": "2026-12-27T18:42:21Z"
+      "pushed_at": "2026-12-28T06:36:43Z"
     },
     {
       "name": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
-      "stars": 86835,
-      "forks": 12414,
-      "size_kb": 134676,
+      "stars": 86909,
+      "forks": 12436,
+      "size_kb": 135622,
       "language": "Python",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "pushed_at": "2026-12-27T15:47:27Z"
+      "pushed_at": "2026-12-28T11:32:49Z"
     },
     {
       "name": "mlabonne/llm-course",
       "url": "https://github.com/mlabonne/llm-course",
-      "stars": 85996,
-      "forks": 9984,
+      "stars": 86015,
+      "forks": 9983,
       "size_kb": 7637,
       "language": null,
       "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
@@ -473,28 +473,28 @@
     {
       "name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "stars": 85446,
-      "forks": 8028,
-      "size_kb": 1439515,
+      "stars": 85529,
+      "forks": 8033,
+      "size_kb": 1452721,
       "language": "Python",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "pushed_at": "2026-12-27T19:53:01Z"
+      "pushed_at": "2026-12-28T11:54:45Z"
     },
     {
       "name": "ruvnet/ruflo",
       "url": "https://github.com/ruvnet/ruflo",
-      "stars": 85428,
-      "forks": 10036,
-      "size_kb": 764233,
+      "stars": 85498,
+      "forks": 10051,
+      "size_kb": 764365,
       "language": "TypeScript",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "pushed_at": "2026-12-27T07:36:35Z"
+      "pushed_at": "2026-12-28T07:28:04Z"
     },
     {
       "name": "Developer-Y/cs-video-courses",
       "url": "https://github.com/Developer-Y/cs-video-courses",
-      "stars": 85273,
-      "forks": 11670,
+      "stars": 85274,
+      "forks": 11669,
       "size_kb": 1517,
       "language": null,
       "description": "List of Computer Science courses with video lectures.",
@@ -503,8 +503,8 @@
     {
       "name": "blader/humanizer",
       "url": "https://github.com/blader/humanizer",
-      "stars": 84950,
-      "forks": 6783,
+      "stars": 85204,
+      "forks": 6799,
       "size_kb": 497,
       "language": "Python",
       "description": "Agent skill that removes signs of AI-generated writing from text",
@@ -513,8 +513,8 @@
     {
       "name": "rohitg00/ai-engineering-from-scratch",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "stars": 84393,
-      "forks": 15266,
+      "stars": 84441,
+      "forks": 15278,
       "size_kb": 214407,
       "language": "Python",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
@@ -523,8 +523,8 @@
     {
       "name": "microsoft/ai-agents-for-beginners",
       "url": "https://github.com/microsoft/ai-agents-for-beginners",
-      "stars": 84214,
-      "forks": 27594,
+      "stars": 84248,
+      "forks": 27607,
       "size_kb": 4187126,
       "language": "Jupyter Notebook",
       "description": "18 Lessons to Get Started Building AI Agents",
@@ -533,7 +533,7 @@
     {
       "name": "d2l-ai/d2l-zh",
       "url": "https://github.com/d2l-ai/d2l-zh",
-      "stars": 83126,
+      "stars": 83131,
       "forks": 12472,
       "size_kb": 316965,
       "language": "Python",
@@ -543,18 +543,28 @@
     {
       "name": "usestrix/strix",
       "url": "https://github.com/usestrix/strix",
-      "stars": 82679,
-      "forks": 9753,
+      "stars": 82892,
+      "forks": 9788,
       "size_kb": 20370,
       "language": "Python",
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "pushed_at": "2026-12-24T18:17:07Z"
     },
     {
+      "name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "stars": 82748,
+      "forks": 3440,
+      "size_kb": 1271052,
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "pushed_at": "2026-12-28T08:03:07Z"
+    },
+    {
       "name": "headroomlabs-ai/headroom",
       "url": "https://github.com/headroomlabs-ai/headroom",
-      "stars": 82666,
-      "forks": 6579,
+      "stars": 82686,
+      "forks": 6582,
       "size_kb": 121952,
       "language": "Python",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
@@ -563,8 +573,8 @@
     {
       "name": "ComposioHQ/awesome-claude-skills",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "stars": 82337,
-      "forks": 10597,
+      "stars": 82385,
+      "forks": 10617,
       "size_kb": 3663,
       "language": "Python",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
@@ -573,27 +583,17 @@
     {
       "name": "shareAI-lab/learn-claude-code",
       "url": "https://github.com/shareAI-lab/learn-claude-code",
-      "stars": 82090,
-      "forks": 13016,
+      "stars": 82119,
+      "forks": 13022,
       "size_kb": 6669,
       "language": "Python",
       "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
       "pushed_at": "2026-11-15T13:41:46Z"
     },
     {
-      "name": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stars": 81668,
-      "forks": 3400,
-      "size_kb": 1222010,
-      "language": "Dart",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "pushed_at": "2026-12-27T16:51:08Z"
-    },
-    {
       "name": "dair-ai/Prompt-Engineering-Guide",
       "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
-      "stars": 81034,
+      "stars": 81059,
       "forks": 8841,
       "size_kb": 82777,
       "language": "MDX",
@@ -603,8 +603,8 @@
     {
       "name": "ZhuLinsen/daily_stock_analysis",
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "stars": 78875,
-      "forks": 60437,
+      "stars": 78899,
+      "forks": 60452,
       "size_kb": 140930,
       "language": "Python",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
@@ -613,8 +613,8 @@
     {
       "name": "tesseract-ocr/tesseract",
       "url": "https://github.com/tesseract-ocr/tesseract",
-      "stars": 78127,
-      "forks": 10979,
+      "stars": 78134,
+      "forks": 10978,
       "size_kb": 56723,
       "language": "C++",
       "description": "Tesseract Open Source OCR Engine (main repository)",
@@ -623,8 +623,8 @@
     {
       "name": "jingyaogong/minimind",
       "url": "https://github.com/jingyaogong/minimind",
-      "stars": 77945,
-      "forks": 10026,
+      "stars": 77979,
+      "forks": 10027,
       "size_kb": 39641,
       "language": "Python",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
@@ -633,18 +633,18 @@
     {
       "name": "ai-job-search-dev/ai-job-search",
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
-      "stars": 77230,
-      "forks": 24221,
-      "size_kb": 6896,
+      "stars": 77282,
+      "forks": 24230,
+      "size_kb": 7033,
       "language": "Python",
       "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-      "pushed_at": "2026-12-27T09:52:22Z"
+      "pushed_at": "2026-12-28T09:07:54Z"
     },
     {
       "name": "openbq-org/OpenBB",
       "url": "https://github.com/openbq-org/OpenBB",
-      "stars": 77061,
-      "forks": 8101,
+      "stars": 77090,
+      "forks": 8104,
       "size_kb": 2440424,
       "language": "Python",
       "description": "Open Data Platform for analysts, quants and AI agents.",
@@ -653,7 +653,7 @@
     {
       "name": "binhnguyennus/awesome-scalability",
       "url": "https://github.com/binhnguyennus/awesome-scalability",
-      "stars": 76850,
+      "stars": 76859,
       "forks": 7254,
       "size_kb": 1607,
       "language": null,
@@ -663,28 +663,28 @@
     {
       "name": "hiyouga/LlamaFactory",
       "url": "https://github.com/hiyouga/LlamaFactory",
-      "stars": 76726,
-      "forks": 9494,
-      "size_kb": 16084,
+      "stars": 76735,
+      "forks": 9497,
+      "size_kb": 16105,
       "language": "Python",
       "description": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
-      "pushed_at": "2026-12-25T03:02:10Z"
+      "pushed_at": "2026-12-28T11:39:01Z"
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 76380,
-      "forks": 7368,
-      "size_kb": 85564,
+      "stars": 76547,
+      "forks": 7378,
+      "size_kb": 85663,
       "language": "HTML",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "pushed_at": "2026-12-27T06:32:13Z"
+      "pushed_at": "2026-12-28T06:32:18Z"
     },
     {
       "name": "asgeirtj/system_prompts_leaks",
       "url": "https://github.com/asgeirtj/system_prompts_leaks",
-      "stars": 75435,
-      "forks": 12235,
+      "stars": 75493,
+      "forks": 12238,
       "size_kb": 29979,
       "language": "JavaScript",
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
@@ -693,8 +693,8 @@
     {
       "name": "thedaviddias/Front-End-Checklist",
       "url": "https://github.com/thedaviddias/Front-End-Checklist",
-      "stars": 75093,
-      "forks": 6772,
+      "stars": 75105,
+      "forks": 6770,
       "size_kb": 8531,
       "language": "MDX",
       "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
@@ -703,8 +703,8 @@
     {
       "name": "microsoft/AI-For-Beginners",
       "url": "https://github.com/microsoft/AI-For-Beginners",
-      "stars": 72259,
-      "forks": 14181,
+      "stars": 72279,
+      "forks": 14185,
       "size_kb": 1768057,
       "language": "Jupyter Notebook",
       "description": "12 Weeks, 24 Lessons, AI for All!",
@@ -713,8 +713,8 @@
     {
       "name": "FoundationAgents/MetaGPT",
       "url": "https://github.com/FoundationAgents/MetaGPT",
-      "stars": 71872,
-      "forks": 9175,
+      "stars": 71881,
+      "forks": 9176,
       "size_kb": 184037,
       "language": "Python",
       "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
@@ -723,17 +723,17 @@
     {
       "name": "code-yeongyu/oh-my-openagent",
       "url": "https://github.com/code-yeongyu/oh-my-openagent",
-      "stars": 71648,
+      "stars": 71652,
       "forks": 5858,
-      "size_kb": 1274464,
+      "size_kb": 1281106,
       "language": "TypeScript",
       "description": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
-      "pushed_at": "2026-12-27T19:44:05Z"
+      "pushed_at": "2026-12-28T11:53:00Z"
     },
     {
       "name": "mem0ai/mem0",
       "url": "https://github.com/mem0ai/mem0",
-      "stars": 71042,
+      "stars": 71075,
       "forks": 8517,
       "size_kb": 70023,
       "language": "Python",
@@ -743,8 +743,8 @@
     {
       "name": "Mintplex-Labs/anything-llm",
       "url": "https://github.com/Mintplex-Labs/anything-llm",
-      "stars": 69690,
-      "forks": 7950,
+      "stars": 69716,
+      "forks": 7952,
       "size_kb": 99460,
       "language": "JavaScript",
       "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
@@ -753,18 +753,18 @@
     {
       "name": "HKUDS/DeepTutor",
       "url": "https://github.com/HKUDS/DeepTutor",
-      "stars": 69468,
-      "forks": 8431,
-      "size_kb": 332475,
+      "stars": 69604,
+      "forks": 8445,
+      "size_kb": 332188,
       "language": "Python",
       "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
-      "pushed_at": "2026-12-26T12:26:48Z"
+      "pushed_at": "2026-12-28T03:31:53Z"
     },
     {
       "name": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
-      "stars": 68824,
-      "forks": 10317,
+      "stars": 68938,
+      "forks": 10339,
       "size_kb": 8829,
       "language": "JavaScript",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
@@ -773,7 +773,7 @@
     {
       "name": "scikit-learn/scikit-learn",
       "url": "https://github.com/scikit-learn/scikit-learn",
-      "stars": 68761,
+      "stars": 68778,
       "forks": 27862,
       "size_kb": 188833,
       "language": "Python",
@@ -784,7 +784,7 @@
       "name": "labmlai/annotated_deep_learning_paper_implementations",
       "url": "https://github.com/labmlai/annotated_deep_learning_paper_implementations",
       "stars": 67868,
-      "forks": 6756,
+      "forks": 6755,
       "size_kb": 156337,
       "language": "Python",
       "description": "🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠",
@@ -793,28 +793,28 @@
     {
       "name": "upstash/context7",
       "url": "https://github.com/upstash/context7",
-      "stars": 67021,
-      "forks": 3434,
-      "size_kb": 54590,
+      "stars": 67056,
+      "forks": 3435,
+      "size_kb": 54667,
       "language": "TypeScript",
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
-      "pushed_at": "2026-12-25T16:15:26Z"
+      "pushed_at": "2026-12-28T10:01:45Z"
     },
     {
       "name": "BerriAI/litellm",
       "url": "https://github.com/BerriAI/litellm",
-      "stars": 66229,
-      "forks": 14464,
-      "size_kb": 3984254,
+      "stars": 66280,
+      "forks": 14485,
+      "size_kb": 3987303,
       "language": "Python",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "pushed_at": "2026-12-27T19:46:54Z"
+      "pushed_at": "2026-12-28T11:52:44Z"
     },
     {
       "name": "sansan0/TrendRadar",
       "url": "https://github.com/sansan0/TrendRadar",
-      "stars": 64867,
-      "forks": 25006,
+      "stars": 64898,
+      "forks": 25009,
       "size_kb": 38401,
       "language": "TypeScript",
       "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
@@ -823,18 +823,18 @@
     {
       "name": "ultralytics/ultralytics",
       "url": "https://github.com/ultralytics/ultralytics",
-      "stars": 64573,
-      "forks": 12161,
-      "size_kb": 74029,
+      "stars": 64590,
+      "forks": 12166,
+      "size_kb": 74411,
       "language": "Python",
       "description": "Ultralytics YOLO27, YOLO26, YOLO11, YOLOv8 — object detection, instance segmentation, semantic segmentation, image classification, pose estimation, object tracking",
-      "pushed_at": "2026-12-27T19:12:27Z"
+      "pushed_at": "2026-12-28T08:49:25Z"
     },
     {
       "name": "keras-team/keras",
       "url": "https://github.com/keras-team/keras",
-      "stars": 64511,
-      "forks": 19820,
+      "stars": 64513,
+      "forks": 19821,
       "size_kb": 60494,
       "language": "Python",
       "description": "Deep Learning for humans",
@@ -843,8 +843,8 @@
     {
       "name": "bojieli/ai-agent-book",
       "url": "https://github.com/bojieli/ai-agent-book",
-      "stars": 62359,
-      "forks": 7389,
+      "stars": 62413,
+      "forks": 7398,
       "size_kb": 847430,
       "language": "Python",
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
@@ -853,18 +853,18 @@
     {
       "name": "crewAIInc/crewAI",
       "url": "https://github.com/crewAIInc/crewAI",
-      "stars": 62313,
-      "forks": 9675,
-      "size_kb": 318862,
+      "stars": 62336,
+      "forks": 9678,
+      "size_kb": 319116,
       "language": "Python",
       "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-      "pushed_at": "2026-12-27T09:16:34Z"
+      "pushed_at": "2026-12-28T10:31:17Z"
     },
     {
       "name": "MemPalace/mempalace",
       "url": "https://github.com/MemPalace/mempalace",
-      "stars": 61163,
-      "forks": 7722,
+      "stars": 61169,
+      "forks": 7723,
       "size_kb": 39347,
       "language": "Python",
       "description": "The best-benchmarked open-source AI memory system. And it's free.",
@@ -873,18 +873,18 @@
     {
       "name": "hesreallyhim/awesome-claude-code",
       "url": "https://github.com/hesreallyhim/awesome-claude-code",
-      "stars": 60889,
-      "forks": 5146,
-      "size_kb": 37504,
+      "stars": 60943,
+      "forks": 5148,
+      "size_kb": 37513,
       "language": "Python",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-      "pushed_at": "2026-12-27T18:06:16Z"
+      "pushed_at": "2026-12-28T09:08:34Z"
     },
     {
       "name": "CorentinJ/Real-Time-Voice-Cloning",
       "url": "https://github.com/CorentinJ/Real-Time-Voice-Cloning",
-      "stars": 60297,
-      "forks": 9332,
+      "stars": 60299,
+      "forks": 9333,
       "size_kb": 369730,
       "language": "Python",
       "description": "Clone a voice in 5 seconds to generate arbitrary speech in real-time",
@@ -893,7 +893,7 @@
     {
       "name": "pathwaycom/serviette",
       "url": "https://github.com/pathwaycom/serviette",
-      "stars": 58531,
+      "stars": 58533,
       "forks": 1531,
       "size_kb": 67886,
       "language": "Python",
@@ -903,7 +903,7 @@
     {
       "name": "ultralytics/yolov5",
       "url": "https://github.com/ultralytics/yolov5",
-      "stars": 58399,
+      "stars": 58403,
       "forks": 17399,
       "size_kb": 18445,
       "language": "Python",
@@ -913,8 +913,8 @@
     {
       "name": "aaif-goose/goose",
       "url": "https://github.com/aaif-goose/goose",
-      "stars": 58279,
-      "forks": 6850,
+      "stars": 58309,
+      "forks": 6856,
       "size_kb": 1010433,
       "language": "Rust",
       "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
@@ -933,8 +933,8 @@
     {
       "name": "ageitgey/face_recognition",
       "url": "https://github.com/ageitgey/face_recognition",
-      "stars": 56937,
-      "forks": 13624,
+      "stars": 56942,
+      "forks": 13622,
       "size_kb": 104032,
       "language": "Python",
       "description": "The world's simplest facial recognition api for Python and the command line",
@@ -943,38 +943,38 @@
     {
       "name": "herdrdev/herdr",
       "url": "https://github.com/herdrdev/herdr",
-      "stars": 56627,
-      "forks": 4549,
+      "stars": 56718,
+      "forks": 4556,
       "size_kb": 50942,
       "language": "Rust",
       "description": "the runtime your coding agents live on",
       "pushed_at": "2026-12-05T21:06:12Z"
     },
     {
-      "name": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 55413,
-      "forks": 7942,
-      "size_kb": 593859,
-      "language": "Python",
-      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "pushed_at": "2026-12-27T19:41:14Z"
-    },
-    {
       "name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
-      "stars": 54846,
-      "forks": 19648,
-      "size_kb": 44736,
+      "stars": 55752,
+      "forks": 19945,
+      "size_kb": 44983,
       "language": "Go",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "pushed_at": "2026-12-27T16:18:16Z"
+      "pushed_at": "2026-12-28T05:47:31Z"
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 55615,
+      "forks": 7963,
+      "size_kb": 601457,
+      "language": "Python",
+      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "pushed_at": "2026-12-28T10:02:03Z"
     },
     {
       "name": "run-llama/llama_index",
       "url": "https://github.com/run-llama/llama_index",
-      "stars": 53412,
-      "forks": 8951,
+      "stars": 53416,
+      "forks": 8958,
       "size_kb": 585264,
       "language": "Python",
       "description": "LlamaIndex is the document processing platform for AI",
@@ -983,28 +983,28 @@
     {
       "name": "yetone/magpie",
       "url": "https://github.com/yetone/magpie",
-      "stars": 52769,
-      "forks": 5050,
-      "size_kb": 644874,
+      "stars": 53005,
+      "forks": 5074,
+      "size_kb": 653272,
       "language": "Go",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "pushed_at": "2026-12-27T19:28:35Z"
+      "pushed_at": "2026-12-28T09:55:17Z"
     },
     {
       "name": "roboflow/supervision",
       "url": "https://github.com/roboflow/supervision",
-      "stars": 52333,
-      "forks": 5059,
-      "size_kb": 5734272,
+      "stars": 52344,
+      "forks": 5062,
+      "size_kb": 5735267,
       "language": "Python",
       "description": "We write your reusable computer vision tools. 💜",
-      "pushed_at": "2026-12-27T18:23:20Z"
+      "pushed_at": "2026-12-28T09:09:40Z"
     },
     {
       "name": "Avik-Jain/100-Days-Of-ML-Code",
       "url": "https://github.com/Avik-Jain/100-Days-Of-ML-Code",
       "stars": 52091,
-      "forks": 11587,
+      "forks": 11586,
       "size_kb": 10955,
       "language": null,
       "description": "100 Days of ML Coding",
