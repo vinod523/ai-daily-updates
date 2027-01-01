@@ -2,7 +2,7 @@
 
 A daily ranking of popular public AI repositories, ordered by GitHub stars.
 
-Last successful refresh: **2027-01-01 11:32:43 UTC**.
+Last successful refresh: **2027-01-01 21:44:50 UTC**.
 
 ## Ranking
 
@@ -10,106 +10,106 @@ Star change compares with the previous successful daily snapshot. New entries sh
 
 | Rank | Repository | Stars | Change | Forks | Size (MiB) | Language |
 | ---: | --- | ---: | ---: | ---: | ---: | --- |
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 332,875 | +200 | 48,421 | 69.8 | JavaScript |
-| 2 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 303,561 | +191 | 38,266 | 539.2 | TypeScript |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,663 | +105 | 64,078 | 1,931.8 | Python |
-| 4 | [stablyai/orca](https://github.com/stablyai/orca) | 229,034 | +856 | 15,003 | 7,831.7 | TypeScript |
-| 5 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 227,754 | +486 | 11,886 | 195.6 | TypeScript |
-| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 223,463 | +271 | 13,358 | 14.0 | JavaScript |
-| 7 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,520 | +27 | 76,852 | 1,454.2 | C++ |
-| 8 | [ollama/ollama](https://github.com/ollama/ollama) | 192,103 | +53 | 20,059 | 105.2 | Go |
-| 9 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,865 | +11 | 45,744 | 760.9 | Python |
-| 10 | [f/prompts.chat](https://github.com/f/prompts.chat) | 181,911 | +20 | 22,984 | 1,002.6 | MDX |
-| 11 | [huggingface/transformers](https://github.com/huggingface/transformers) | 170,589 | +28 | 35,676 | 584.5 | Python |
-| 12 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 167,763 | +228 | 16,189 | 41.1 | Python |
-| 13 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165,529 | -1 | 30,324 | 35.7 | Python |
-| 14 | [langgenius/dify](https://github.com/langgenius/dify) | 164,063 | +20 | 26,083 | 853.6 | Python |
-| 15 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 162,643 | +27 | 23,556 | 1,095.0 | Svelte |
-| 16 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,622 | +6 | 10,595 | 1,817.1 | Python |
-| 17 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 151,681 | +53 | 24,552 | 536.4 | Python |
-| 18 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,423 | +14 | 25,428 | 640.6 | Python |
-| 19 | [garrytan/gstack](https://github.com/garrytan/gstack) | 146,744 | +58 | 21,595 | 352.4 | TypeScript |
-| 20 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 136,084 | +189 | 9,269 | 290.4 | JavaScript |
-| 21 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 132,202 | +34 | 11,270 | 77.2 | TypeScript |
-| 22 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 129,816 | +68 | 7,628 | 24.5 | Go |
-| 23 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 128,147 | +55 | 24,352 | 11.5 | TypeScript |
-| 24 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 126,342 | +16 | 68,329 | 7,009.0 | Jupyter Notebook |
-| 25 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 126,055 | +117 | 20,962 | 708.8 | TypeScript |
-| 26 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 124,832 | +47 | 11,092 | 1,591.5 | TypeScript |
-| 27 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124,799 | +32 | 14,054 | 43.5 | Python |
-| 28 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 117,875 | +283 | 11,558 | 600.9 | TypeScript |
-| 29 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 116,499 | +226 | 7,999 | 1,665.4 | JavaScript |
-| 30 | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110,872 | +25 | 17,159 | 17.5 | Jupyter Notebook |
-| 31 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,510 | +19 | 15,287 | 104.6 | TypeScript |
-| 32 | [pytorch/pytorch](https://github.com/pytorch/pytorch) | 106,618 | +18 | 30,451 | 1,766.6 | Python |
-| 33 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 104,006 | +215 | 3,056 | 410.8 | JavaScript |
-| 34 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 103,684 | +11 | 15,002 | 152.7 | Python |
-| 35 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99,993 | +29 | 27,125 | 466.2 | Python |
-| 36 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 98,582 | +173 | 15,835 | 4,795.8 | TypeScript |
-| 37 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 97,501 | +38 | 11,962 | 217.5 | Go |
-| 38 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,809 | +21 | 13,062 | 759.4 | TypeScript |
-| 39 | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 93,156 | +4 | 23,180 | 2,793.0 | Jupyter Notebook |
-| 40 | [opencv/opencv](https://github.com/opencv/opencv) | 92,422 | +26 | 57,259 | 566.6 | C++ |
-| 41 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 92,051 | +54 | 5,989 | 22.0 | Rust |
-| 42 | [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 91,548 | +16 | 11,397 | 308.1 | Python |
-| 43 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 89,666 | +25 | 9,473 | 149.1 | Python |
-| 44 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 89,251 | +77 | 7,965 | 63.5 | Python |
-| 45 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 88,485 | +266 | 12,679 | 138.3 | Python |
-| 46 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 88,052 | +783 | 3,619 | 1,448.5 | Dart |
-| 47 | [blader/humanizer](https://github.com/blader/humanizer) | 86,412 | +114 | 6,886 | 0.5 | — |
-| 48 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 86,334 | +91 | 8,111 | 1,635.1 | Python |
-| 49 | [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | 86,092 | +5 | 9,992 | 7.5 | — |
-| 50 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85,886 | +38 | 10,092 | 749.3 | TypeScript |
-| 51 | [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | 85,304 | +2 | 11,669 | 1.6 | — |
-| 52 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 84,814 | +24 | 15,351 | 210.9 | Python |
-| 53 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 84,590 | +36 | 27,761 | 4,089.3 | Jupyter Notebook |
-| 54 | [usestrix/strix](https://github.com/usestrix/strix) | 83,735 | +68 | 9,979 | 20.2 | Python |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 333,111 | +436 | 48,449 | 69.8 | JavaScript |
+| 2 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 303,720 | +350 | 38,293 | 539.2 | TypeScript |
+| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 278,773 | +215 | 64,122 | 1,935.5 | Python |
+| 4 | [stablyai/orca](https://github.com/stablyai/orca) | 229,758 | +1,580 | 15,049 | 7,886.5 | TypeScript |
+| 5 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 228,240 | +972 | 11,919 | 195.7 | TypeScript |
+| 6 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 223,788 | +596 | 13,384 | 14.0 | JavaScript |
+| 7 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,544 | +51 | 76,857 | 1,454.2 | C++ |
+| 8 | [ollama/ollama](https://github.com/ollama/ollama) | 192,146 | +96 | 20,068 | 105.2 | Go |
+| 9 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,881 | +27 | 45,743 | 762.5 | Python |
+| 10 | [f/prompts.chat](https://github.com/f/prompts.chat) | 181,928 | +37 | 22,988 | 1,002.6 | MDX |
+| 11 | [huggingface/transformers](https://github.com/huggingface/transformers) | 170,616 | +55 | 35,683 | 584.5 | Python |
+| 12 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 168,024 | +489 | 16,206 | 41.2 | Python |
+| 13 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | 165,530 | +0 | 30,322 | 35.7 | Python |
+| 14 | [langgenius/dify](https://github.com/langgenius/dify) | 164,085 | +42 | 26,091 | 853.6 | Python |
+| 15 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 162,681 | +65 | 23,557 | 1,095.1 | Svelte |
+| 16 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,627 | +11 | 10,606 | 1,817.1 | Python |
+| 17 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 151,726 | +98 | 24,563 | 536.4 | Python |
+| 18 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,436 | +27 | 25,429 | 640.6 | Python |
+| 19 | [garrytan/gstack](https://github.com/garrytan/gstack) | 146,816 | +130 | 21,600 | 351.1 | TypeScript |
+| 20 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 136,261 | +366 | 9,284 | 344.1 | JavaScript |
+| 21 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 132,254 | +86 | 11,278 | 77.3 | TypeScript |
+| 22 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 129,874 | +126 | 7,633 | 24.5 | Go |
+| 23 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 128,208 | +116 | 24,363 | 11.5 | TypeScript |
+| 24 | [microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) | 126,366 | +40 | 68,340 | 7,009.0 | Jupyter Notebook |
+| 25 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 126,189 | +251 | 20,976 | 711.7 | TypeScript |
+| 26 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 124,881 | +96 | 11,101 | 1,589.3 | TypeScript |
+| 27 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124,838 | +71 | 14,061 | 43.5 | Python |
+| 28 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 118,162 | +570 | 11,608 | 601.2 | TypeScript |
+| 29 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 116,753 | +480 | 8,011 | 1,665.6 | JavaScript |
+| 30 | [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | 110,911 | +64 | 17,169 | 17.5 | Jupyter Notebook |
+| 31 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 110,519 | +28 | 15,293 | 104.6 | TypeScript |
+| 32 | [pytorch/pytorch](https://github.com/pytorch/pytorch) | 106,633 | +33 | 30,454 | 1,766.3 | Python |
+| 33 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 104,148 | +357 | 3,061 | 405.7 | JavaScript |
+| 34 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 103,697 | +24 | 15,004 | 152.7 | Python |
+| 35 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 100,027 | +63 | 27,137 | 466.2 | Python |
+| 36 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 98,802 | +393 | 15,874 | 4,806.3 | TypeScript |
+| 37 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 97,523 | +60 | 11,971 | 217.4 | Go |
+| 38 | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,837 | +49 | 13,067 | 759.4 | TypeScript |
+| 39 | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 93,165 | +13 | 23,179 | 2,793.0 | Jupyter Notebook |
+| 40 | [opencv/opencv](https://github.com/opencv/opencv) | 92,447 | +51 | 57,263 | 566.6 | C++ |
+| 41 | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | 92,129 | +132 | 5,993 | 22.1 | Rust |
+| 42 | [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) | 91,560 | +28 | 11,397 | 308.1 | Python |
+| 43 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 89,691 | +50 | 9,478 | 149.1 | Python |
+| 44 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 89,333 | +159 | 7,977 | 63.5 | Python |
+| 45 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 88,719 | +1,450 | 3,633 | 1,527.0 | Dart |
+| 46 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 88,589 | +370 | 12,697 | 139.4 | Python |
+| 47 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 86,544 | +301 | 8,126 | 1,682.6 | Python |
+| 48 | [blader/humanizer](https://github.com/blader/humanizer) | 86,527 | +229 | 6,904 | 0.5 | — |
+| 49 | [mlabonne/llm-course](https://github.com/mlabonne/llm-course) | 86,099 | +12 | 9,992 | 7.5 | — |
+| 50 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 85,943 | +95 | 10,094 | 748.9 | TypeScript |
+| 51 | [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | 85,307 | +5 | 11,669 | 1.6 | — |
+| 52 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 84,835 | +45 | 15,358 | 210.9 | Python |
+| 53 | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | 84,653 | +99 | 27,790 | 4,089.3 | Jupyter Notebook |
+| 54 | [usestrix/strix](https://github.com/usestrix/strix) | 83,816 | +149 | 9,992 | 20.2 | Python |
 | 55 | [d2l-ai/d2l-zh](https://github.com/d2l-ai/d2l-zh) | 83,148 | +0 | 12,469 | 309.5 | Python |
-| 56 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 82,884 | +23 | 6,605 | 120.8 | Python |
-| 57 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 82,604 | +18 | 10,697 | 3.6 | Python |
-| 58 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 82,236 | +9 | 13,032 | 6.5 | Python |
-| 59 | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 81,126 | +8 | 8,850 | 80.8 | MDX |
-| 60 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 79,266 | +46 | 60,587 | 137.8 | Python |
-| 61 | [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | 78,182 | +1 | 10,995 | 55.5 | C++ |
-| 62 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 78,167 | +14 | 10,058 | 38.7 | Python |
-| 63 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 77,540 | +37 | 24,241 | 6.6 | Python |
-| 64 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 77,445 | +81 | 7,432 | 84.2 | HTML |
-| 65 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 77,311 | +30 | 8,132 | 2,383.2 | Python |
-| 66 | [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 76,968 | +13 | 7,257 | 1.6 | — |
-| 67 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,766 | +6 | 9,520 | 16.0 | Python |
-| 68 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 75,783 | +28 | 12,265 | 29.3 | JavaScript |
-| 69 | [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | 75,128 | +5 | 6,775 | 8.3 | MDX |
-| 70 | [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 72,380 | +13 | 14,209 | 1,726.0 | Jupyter Notebook |
-| 71 | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,907 | +4 | 9,179 | 179.7 | Python |
-| 72 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,678 | +2 | 5,869 | 1,285.9 | TypeScript |
-| 73 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 71,253 | +21 | 8,551 | 68.9 | Python |
-| 74 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 70,471 | +94 | 10,551 | 8.5 | JavaScript |
-| 75 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 70,217 | +57 | 8,530 | 340.6 | Python |
-| 76 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 69,856 | +18 | 7,986 | 96.6 | JavaScript |
-| 77 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68,864 | +9 | 27,880 | 184.7 | Python |
-| 78 | [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | 67,866 | +0 | 6,748 | 152.7 | Python |
-| 79 | [upstash/context7](https://github.com/upstash/context7) | 67,231 | +19 | 3,458 | 54.2 | TypeScript |
-| 80 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 66,498 | +19 | 14,609 | 4,021.8 | Python |
-| 81 | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 65,240 | +121 | 25,068 | 37.5 | TypeScript |
-| 82 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | 64,671 | +5 | 12,191 | 73.0 | Python |
-| 83 | [keras-team/keras](https://github.com/keras-team/keras) | 64,504 | +1 | 19,822 | 59.1 | Python |
-| 84 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 62,668 | +30 | 7,428 | 827.6 | Python |
-| 85 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,455 | +15 | 9,732 | 311.5 | Python |
-| 86 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 61,341 | +432 | 22,145 | 51.6 | Go |
-| 87 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 61,234 | +7 | 7,724 | 37.4 | Python |
-| 88 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 61,197 | +31 | 5,154 | 36.7 | Python |
-| 89 | [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 60,309 | -2 | 9,328 | 361.1 | Python |
-| 90 | [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | 58,518 | -3 | 1,530 | 66.3 | Python |
-| 91 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 58,440 | +9 | 6,873 | 987.1 | Rust |
-| 92 | [ultralytics/yolov5](https://github.com/ultralytics/yolov5) | 58,400 | +1 | 17,401 | 18.1 | Python |
-| 93 | [deepfakes/faceswap](https://github.com/deepfakes/faceswap) | 57,659 | -2 | 13,383 | 200.6 | Python |
-| 94 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | 57,093 | +30 | 4,586 | 50.0 | Rust |
+| 56 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | 82,919 | +58 | 6,607 | 120.3 | Python |
+| 57 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 82,629 | +43 | 10,705 | 3.6 | Python |
+| 58 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | 82,244 | +17 | 13,031 | 6.5 | Python |
+| 59 | [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 81,133 | +15 | 8,849 | 80.8 | MDX |
+| 60 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | 79,293 | +73 | 60,604 | 138.3 | Python |
+| 61 | [tesseract-ocr/tesseract](https://github.com/tesseract-ocr/tesseract) | 78,188 | +7 | 10,996 | 55.7 | C++ |
+| 62 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 78,177 | +24 | 10,061 | 38.7 | Python |
+| 63 | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | 77,578 | +75 | 24,246 | 6.7 | Python |
+| 64 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 77,549 | +185 | 7,436 | 84.2 | HTML |
+| 65 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 77,338 | +57 | 8,135 | 2,383.2 | Python |
+| 66 | [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 76,985 | +30 | 7,255 | 1.6 | — |
+| 67 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory) | 76,771 | +11 | 9,523 | 16.0 | Python |
+| 68 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 75,809 | +54 | 12,265 | 29.3 | JavaScript |
+| 69 | [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) | 75,128 | +5 | 6,774 | 8.3 | MDX |
+| 70 | [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 72,394 | +27 | 14,210 | 1,726.0 | Jupyter Notebook |
+| 71 | [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 71,907 | +4 | 9,178 | 179.7 | Python |
+| 72 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | 71,682 | +6 | 5,868 | 1,291.5 | TypeScript |
+| 73 | [mem0ai/mem0](https://github.com/mem0ai/mem0) | 71,275 | +43 | 8,555 | 68.9 | Python |
+| 74 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 70,572 | +195 | 10,564 | 8.5 | JavaScript |
+| 75 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 70,251 | +91 | 8,535 | 351.3 | Python |
+| 76 | [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 69,882 | +44 | 7,993 | 96.6 | JavaScript |
+| 77 | [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 68,869 | +14 | 27,881 | 184.5 | Python |
+| 78 | [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | 67,870 | +4 | 6,748 | 152.7 | Python |
+| 79 | [upstash/context7](https://github.com/upstash/context7) | 67,250 | +38 | 3,462 | 54.2 | TypeScript |
+| 80 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 66,514 | +35 | 14,629 | 4,028.2 | Python |
+| 81 | [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar) | 65,311 | +192 | 25,076 | 37.5 | TypeScript |
+| 82 | [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | 64,676 | +10 | 12,194 | 72.9 | Python |
+| 83 | [keras-team/keras](https://github.com/keras-team/keras) | 64,506 | +3 | 19,822 | 59.1 | Python |
+| 84 | [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 62,679 | +41 | 7,433 | 827.6 | Python |
+| 85 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 62,467 | +27 | 9,740 | 311.5 | Python |
+| 86 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 61,775 | +866 | 22,321 | 51.3 | Go |
+| 87 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 61,249 | +22 | 7,727 | 37.5 | Python |
+| 88 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 61,227 | +61 | 5,156 | 36.7 | Python |
+| 89 | [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 60,310 | -1 | 9,328 | 361.1 | Python |
+| 90 | [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | 58,514 | -7 | 1,530 | 66.3 | Python |
+| 91 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | 58,447 | +16 | 6,878 | 987.2 | Rust |
+| 92 | [ultralytics/yolov5](https://github.com/ultralytics/yolov5) | 58,400 | +1 | 17,402 | 18.1 | Python |
+| 93 | [deepfakes/faceswap](https://github.com/deepfakes/faceswap) | 57,662 | +1 | 13,384 | 200.6 | Python |
+| 94 | [herdrdev/herdr](https://github.com/herdrdev/herdr) | 57,129 | +66 | 4,588 | 50.0 | Rust |
 | 95 | [ageitgey/face_recognition](https://github.com/ageitgey/face_recognition) | 56,942 | -2 | 13,619 | 101.6 | Python |
-| 96 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 56,210 | +58 | 8,069 | 584.9 | Python |
-| 97 | [yetone/magpie](https://github.com/yetone/magpie) | 54,136 | +114 | 5,198 | 695.8 | Go |
-| 98 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,426 | +4 | 8,976 | 571.2 | Python |
-| 99 | [roboflow/supervision](https://github.com/roboflow/supervision) | 52,388 | +3 | 5,084 | 5,650.7 | Python |
-| 100 | [Avik-Jain/100-Days-Of-ML-Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code) | 52,091 | +1 | 11,583 | 10.7 | — |
+| 96 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 56,250 | +98 | 8,074 | 585.1 | Python |
+| 97 | [yetone/magpie](https://github.com/yetone/magpie) | 54,226 | +204 | 5,205 | 696.8 | Go |
+| 98 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53,431 | +9 | 8,976 | 571.0 | Python |
+| 99 | [roboflow/supervision](https://github.com/roboflow/supervision) | 52,396 | +11 | 5,085 | 5,650.7 | Python |
+| 100 | [Avik-Jain/100-Days-Of-ML-Code](https://github.com/Avik-Jain/100-Days-Of-ML-Code) | 52,092 | +2 | 11,582 | 10.7 | — |
 
 ## Methodology
 
